@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#0A1020"/>
+  <circle cx="210" cy="120" r="190" fill="#3B82F6" fill-opacity="0.14"/>
+  <circle cx="620" cy="340" r="190" fill="#22D3EE" fill-opacity="0.11"/>
+  <rect x="64" y="54" width="672" height="342" rx="16" fill="#0D1425" stroke="#22D3EE" stroke-opacity="0.3" stroke-width="1.5"/>
+  <!-- Stylized curve wireframe (abstract price trend, no fabricated numbers) -->
+  <rect x="96" y="96" width="608" height="176" rx="12" fill="#080D1A" stroke="#94A3B8" stroke-opacity="0.16"/>
+  <path d="M126 232 C196 226, 224 182, 294 188 C364 194, 412 142, 486 154 C560 166, 610 124, 672 132" stroke="url(#curveGrad)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M126 244 C196 238, 224 202, 294 210 C364 218, 412 178, 486 184 C560 190, 610 162, 672 168" stroke="#3B82F6" stroke-opacity="0.38" stroke-width="2" stroke-dasharray="6 6" stroke-linecap="round"/>
+  <circle cx="294" cy="188" r="6" fill="#3B82F6"/>
+  <circle cx="486" cy="154" r="6" fill="#22D3EE"/>
+  <circle cx="672" cy="132" r="6" fill="#22D3EE"/>
+  <!-- Architecture blocks -->
+  <rect x="96" y="294" width="188" height="58" rx="10" fill="#080D1A" stroke="#3B82F6" stroke-opacity="0.28"/>
+  <text x="190" y="328" text-anchor="middle" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="500">Market Linkages</text>
+  <rect x="306" y="294" width="188" height="58" rx="10" fill="#080D1A" stroke="#22D3EE" stroke-opacity="0.28"/>
+  <text x="400" y="328" text-anchor="middle" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="500">FastAPI + Postgres</text>
+  <rect x="516" y="294" width="188" height="58" rx="10" fill="#080D1A" stroke="#3B82F6" stroke-opacity="0.28"/>
+  <text x="610" y="328" text-anchor="middle" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="500">XGBoost &amp; LSTM</text>
+  <rect x="266" y="376" width="268" height="28" rx="14" fill="#080D1A" stroke="#22D3EE" stroke-opacity="0.4"/>
+  <text x="400" y="394" text-anchor="middle" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="1.2">SCREENSHOT PLACEHOLDER</text>
+  <defs>
+    <linearGradient id="curveGrad" x1="126" y1="0" x2="672" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#0D1425"/>
+  <rect x="1.5" y="1.5" width="397" height="397" rx="26.5" stroke="url(#borderGrad)" stroke-width="2" stroke-opacity="0.55" stroke-dasharray="10 8"/>
+  <circle cx="200" cy="175" r="108" fill="url(#glow)" opacity="0.5"/>
+  <!-- Minimal abstract user silhouette placeholder (not a stock photo) -->
+  <circle cx="200" cy="148" r="44" fill="#16223B" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="2"/>
+  <path d="M118 286C118 238 154 206 200 206C246 206 282 238 282 286" fill="#16223B" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
+  <!-- Label pill -->
+  <rect x="78" y="318" width="244" height="36" rx="18" fill="#080D1A" stroke="#3B82F6" stroke-opacity="0.4"/>
+  <text x="200" y="341" text-anchor="middle" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="500">PROFILE PHOTO PLACEHOLDER</text>
+  <defs>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(200 175) rotate(90) scale(108)">
+      <stop stop-color="#3B82F6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#0D1425" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
