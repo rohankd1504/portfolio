@@ -102,7 +102,6 @@ export const FEATURED_CREDENTIALS: FeaturedCredential[] = [
     examScore: '39/75',
     rollNumber: 'NPTEL26CS145S562700249',
     verificationUrl: 'https://beta.nptel.ac.in/verify/NOC-MA06-69SN-61288',
-    verificationLabel: 'Verify NPTEL Certificate',
     courses: [],
   },
 ];
