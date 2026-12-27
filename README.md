@@ -1,5 +1,7 @@
 # Rohan Dagade — Developer Portfolio
 
+[![Live Site](https://img.shields.io/badge/Live_Demo-portfolio--rohankd1504.vercel.app-3B82F6?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-rohankd1504.vercel.app/)
+
 Personal developer portfolio showcasing my full-stack web engineering and applied AI/ML projects, academic background, and verified technical certifications.
 
 ## Highlights
