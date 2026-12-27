@@ -107,8 +107,8 @@ export const PROFILE: ProfileData = {
     },
     {
       label: 'LinkedIn',
-      handle: 'linkedin.com/in/rohan-dagade-956545289',
-      href: 'https://www.linkedin.com/in/rohan-dagade-956545289/',
+      handle: 'linkedin.com/in/rohan-dagade',
+      href: 'https://www.linkedin.com/in/rohan-dagade/',
       isPlaceholder: false,
     },
   ],

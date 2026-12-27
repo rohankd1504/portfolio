@@ -59,4 +59,4 @@ npm run build
 
 - **Email:** rohankd1504@gmail.com
 - **GitHub:** [github.com/rohankd1504](https://github.com/rohankd1504)
-- **LinkedIn:** [linkedin.com/in/rohan-dagade-956545289](https://www.linkedin.com/in/rohan-dagade-956545289/)
+- **LinkedIn:** [linkedin.com/in/rohan-dagade](https://www.linkedin.com/in/rohan-dagade/)
